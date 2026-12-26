@@ -1,3 +1,4 @@
+# Setup llama.cpp PlayBook 
 
 this is seting on my notebook lennovo y520 ram 16GB and VRAM 4GB
 
